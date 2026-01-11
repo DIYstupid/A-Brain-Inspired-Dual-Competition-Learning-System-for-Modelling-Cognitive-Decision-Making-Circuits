@@ -1,0 +1,9 @@
+torch
+numpy
+pandas
+tqdm
+scikit-learn
+mne
+scipy
+networkx
+matplotlib
